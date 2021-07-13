@@ -9,17 +9,17 @@ Run the commands :
 `npm run build` --> to build the dist folder
 
 ## Database
-1/Create .env which contains : 
+1/ Don't forget to put your .env in your src folder
 
-    API_BASE_URL = /api/v1/
-    NODE_ENV = development
-    DB_DIALECT = mysql
-    DB_DATABASE = e_brairie
-    DB_USERNAME = <username>
-    DB_PASSWORD = <password>
-    DB_HOST = localhost
-    DB_PORT = 3306
-
+    API_BASE_URL 
+    NODE_ENV 
+    DB_DIALECT 
+    DB_DATABASE 
+    DB_USERNAME
+    DB_PASSWORD
+    DB_HOST 
+    DB_PORT
+    
 2/ Start your mysql service and run the command : 
     `create DATABASE e_brairie;`
 
