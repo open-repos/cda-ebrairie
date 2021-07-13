@@ -9,7 +9,7 @@ export const API_BASE_URL = process.env.API_BASE_URL || "/api/v1/";
 
 //Database credentials
 export const DB_DIALECT = process.env.DB_DIALECT || "mysql";
-export const DB_DATABASE = process.env.DB_DATABASE || "e-brairie";
+export const DB_DATABASE = process.env.DB_DATABASE || "e_brairie";
 export const DB_USERNAME = process.env.DB_USERNAME || "root";
 export const DB_PASSWORD = process.env.DB_PASSWORD || "";
 export const DB_HOST = process.env.DB_HOST || "localhost";
