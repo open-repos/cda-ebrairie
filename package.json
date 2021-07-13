@@ -1,0 +1,32 @@
+{
+  "name": "e-brairie",
+  "version": "1.0.0",
+  "description": "This a library application which allows users to borrow books and administrators to manage members' accounts.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "npx tsc -w",
+    "dev": "nodemon dist/index.js",
+    "build": "npx tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com/Maelys-LC/e-brairie.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/Maelys-LC/e-brairie/issues"
+  },
+  "homepage": "https://gitlab.com/Maelys-LC/e-brairie#readme",
+  "devDependencies": {
+    "@types/node": "^16.3.1",
+    "nodemon": "^2.0.12",
+    "typescript": "^4.3.5"
+  },
+  "dependencies": {
+    "@types/express": "^4.17.13",
+    "express": "^4.17.1"
+  }
+}
