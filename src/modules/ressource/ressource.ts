@@ -1,29 +1,41 @@
-// Domain: User
+// Domain: Ressource
 
-interface IUser {
+import { Type } from '../type/type'
+import { Category } from '../category/category'
+import { Author } from '../author/author'
+
+interface IRessource {
     id: number
-    email: string
-    password: string
-    isAdmin: boolean
+    title: string
+    quantity: number
+    type: Type
+    category: Category
+    author: Author
 }
 
-export type UserProps = {
+export type RessourceProps = {
     id: number
-    email: string
-    password: string
-    isAdmin: boolean
+    title: string
+    quantity: number
+    type: Type
+    category: Category
+    author: Author
 }
 
-export class User implements IUser {
+export class Ressource implements IRessource {
     public id: number
-    public email: string
-    public password: string
-    public isAdmin: boolean
+    public title: string
+    public quantity: number
+    public type: Type
+    public category: Category
+    public author: Author
 
-    constructor(props: UserProps) {
+    constructor(props: RessourceProps) {
         this.id = props.id
-        this.email = props.email
-        this.password = props.password
-        this.isAdmin = props.isAdmin
+        this.title = props.title
+        this.quantity = props.quantity
+        this.type = props.type
+        this.category = props.category
+        this.author = props.author
     }    
 }

@@ -7,8 +7,8 @@ import {
   DB_PASSWORD,
 } from "../../../constant";
 
-const databaseCredentials = {
-  development: {
+const databaseCredentials: {[index: string]: any} = {
+  "development": {
     type: DB_DIALECT,
     database: DB_DATABASE,
     host: DB_HOST,
@@ -18,7 +18,7 @@ const databaseCredentials = {
     synchronize: true,
     entities: [] as any[],
   },
-  production: {
+  "production": {
     type: DB_DIALECT,
     database: DB_DATABASE,
     host: DB_HOST,

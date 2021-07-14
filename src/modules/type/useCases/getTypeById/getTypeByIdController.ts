@@ -24,6 +24,6 @@ export class GetTypeByIdController {
 
         console.log('Controller type result', result)
 
-        res.status(200).json(result)
+        return res.status(200).json(result)
     }
 }
