@@ -17,10 +17,10 @@ export class TypeRepo {
     //     return await TypeEntity.find()
     // }
 
-    // public async getTypeById(id: any) {
-    //     const TypeEntity = this.entities.Type
-    //     return await TypeEntity.findOne({where: {id: id}})
-    // }
+    public async getTypeById(id: any) {
+        const TypeEntity = this.entities.Type
+        return await TypeEntity.findOne({where: {id: id}})
+    }
 
     // public async deleteType(id: any) {
     //     const TypeEntity = this.entities.Type
