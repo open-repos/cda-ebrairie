@@ -3,9 +3,13 @@ This a library application which allows users to borrow books and administrators
 
 ## How to run the project ?
 Run the commands : 
+
 `npm install` --> to install the packages mentioned in the package.json
+
 `npm run watch` --> for typescript to update in real time the dist folder
+
 `npm run dev` --> to start nodemon (a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected)
+
 `npm run build` --> to build the dist folder
 
 ## Database
