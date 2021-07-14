@@ -1,4 +1,3 @@
-  
 import { IsString, IsDefined, MinLength, IsInt } from 'class-validator'
 import { AbstractDto } from '../../../../common/abstractDto'
 

@@ -17,10 +17,10 @@ export class CategoryRepo {
     //     return await CategoryEntity.find()
     // }
 
-    // public async getCategoryById(id: any) {
-    //     const CategoryEntity = this.entities.Category
-    //     return await CategoryEntity.findOne({where: {id: id}})
-    // }
+    public async getCategoryById(id: any) {
+        const CategoryEntity = this.entities.Category
+        return await CategoryEntity.findOne({where: {id: id}})
+    }
 
     // public async deleteCategory(id: any) {
     //     const CategoryEntity = this.entities.Category
