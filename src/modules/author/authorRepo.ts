@@ -1,5 +1,4 @@
 import { authorProps} from './authorTypes'
-// import { Author } from '../../app/database/typeorm/entities/author';
 
 export class AuthorRepo {
     private entities:any ;
