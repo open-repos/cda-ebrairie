@@ -1,5 +1,5 @@
 import { MemberRepo } from "../../memberRepo";
-import { loginMemberProps } from "../../memberTypes";
+import { loginProps } from "../../memberTypes";
 import argon2 from "argon2";
 import { sign } from "jsonwebtoken";
 import { JWT_PASSPHRASE } from "../../../../constant";
@@ -13,7 +13,7 @@ export class Login {
   }
 
   //This is what our use case will do
-  public async execute(props: loginMemberProps) {
+  public async execute(props: loginProps) {
     try {
       const { email, password } = props;
       console.log("email : ", email);
@@ -42,7 +42,10 @@ export class Login {
       }
 
       //Création de notre JWT token
-      const jwtToken = sign({ id: member.id }, JWT_PASSPHRASE);
+      const jwtToken = sign(
+        { id: member.id, isAdmin: member.isAdmin },
+        JWT_PASSPHRASE
+      );
       console.log("TOKEN", jwtToken);
 
       return {

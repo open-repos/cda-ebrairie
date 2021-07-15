@@ -11,8 +11,8 @@ export class LoginController {
 
   async execute(req: Request, res: Response): Promise<void | any> {
     try {
-      const requestUserDto = new RequestLoginDto(req.body);
-      const dtoErrors = await requestUserDto.isValid(requestUserDto);
+      const requestMemberDto = new RequestLoginDto(req.body);
+      const dtoErrors = await requestMemberDto.isValid(requestMemberDto);
 
       if (!!dtoErrors) {
         return res.status(400).json(dtoErrors);
@@ -27,13 +27,13 @@ export class LoginController {
       let data;
 
       if (result.payload) {
-        const { id, password, ...userWithoutPasswordAndId } =
-          result.payload.user;
+        const { id, password, ...memberWithoutPasswordAndId } =
+          result.payload.member;
         console.log(
-          "user controller without id and password",
-          userWithoutPasswordAndId
+          "member controller without id and password",
+          memberWithoutPasswordAndId
         );
-        data = userWithoutPasswordAndId;
+        data = memberWithoutPasswordAndId;
       }
 
       // res.cookie(
@@ -43,10 +43,7 @@ export class LoginController {
       // );
 
       return res
-        .cookie("token", result.payload?.token, {
-          maxAge: 900000,
-          httpOnly: true,
-        })
+        .send({ token: result.payload?.token, member: result.payload?.member })
         .status(200)
         .json(data);
 

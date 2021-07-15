@@ -6,7 +6,7 @@ export type createMemberProps = {
   isAdmin: boolean;
 };
 
-export type loginMemberProps = {
+export type loginProps = {
   email: string;
   password: string;
 };
