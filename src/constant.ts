@@ -1,7 +1,7 @@
 require("dotenv").config();
 
 //general
-export const NODE_ENV = process.env.NODE_ENV || "development";
+export const NODE_ENV: string = process.env.NODE_ENV || "development";
 export const __prod__ = NODE_ENV === "production";
 
 //API

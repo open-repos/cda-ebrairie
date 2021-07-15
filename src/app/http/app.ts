@@ -4,7 +4,7 @@ import { API_BASE_URL } from "../../constant";
 
 import morgan from "morgan";
 
-export const createServer = async (): Promise<express.Application> => {
+export const createServer = (): express.Application => {
   const app: express.Application = express();
   app.use(express.json());
   app.use(morgan("combined"));
