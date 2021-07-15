@@ -34,4 +34,12 @@ export class MemberRepo {
 
     return result;
   }
+
+  public async getMemberById(id: any) {
+    const MemberEntity = this.entities.Member;
+
+    const result = await MemberEntity.findOne({ id: id });
+
+    return result;
+  }
 }

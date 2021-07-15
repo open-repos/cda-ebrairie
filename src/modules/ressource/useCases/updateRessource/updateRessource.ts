@@ -8,7 +8,7 @@ export class UpdateRessource{
         this.ressourceRepo = ressourceRepo
     }
 
-    public async updateRessource(id: any, newProps: ressourceProps) {
+    public async updateRessource(id: number|string, newProps: ressourceProps) {
         return await this.ressourceRepo.updateRessource(id, newProps)
     }
 }

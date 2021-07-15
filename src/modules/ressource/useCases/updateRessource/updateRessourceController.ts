@@ -20,14 +20,6 @@ export class UpdateRessourceController{
             });
         }
 
-        if (!quantity) {
-            return res.status(400).json({
-                error: {
-                    message: 'Quantity is required'
-                }
-            });
-        }
-        
         if (!type) {
             return res.status(400).json({
                 error: {
