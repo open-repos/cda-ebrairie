@@ -33,13 +33,13 @@ export class RessourceRepo {
     }
 
 
-    // public async deleteRessource(id: any) {
-    //     const RessourceEntity = this.entities.Ressource
-    //     return await RessourceEntity.delete({id: id})
-    // }
+    public async deleteRessource(id: any) {
+        const RessourceEntity = this.entities.Ressource
+        return await RessourceEntity.delete({id: id})
+    }
 
-    // public async updateRessource(id: any, newProps: typeProps) {
-    //     const RessourceEntity = this.entities.Ressource
-    //     return await RessourceEntity.update({id: id}, newProps)
-    // }
+    public async updateRessource(id: any, newProps: ressourceProps) {
+        const RessourceEntity = this.entities.Ressource
+        return await RessourceEntity.update({id: id}, newProps)
+    }
 }
