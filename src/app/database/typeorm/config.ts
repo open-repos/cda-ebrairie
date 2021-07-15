@@ -7,11 +7,12 @@ import {
   DB_PASSWORD,
 } from "../../../constant";
 
-const databaseCredentials: {[index: string]: any} = {
-  "development": {
+const databaseCredentials:{[index:string]:any} = {
+  development: {
     type: DB_DIALECT,
     database: DB_DATABASE,
     host: DB_HOST,
+    socketPath: "/Applications/MAMP/tmp/mysql/mysql.sock",
     username: DB_USERNAME,
     password: DB_PASSWORD,
     logging: true,
