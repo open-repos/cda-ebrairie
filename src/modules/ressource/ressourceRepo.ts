@@ -24,12 +24,12 @@ export class RessourceRepo {
 
     public async getRessourcesByCategory(category: any) {
         const RessourceEntity = this.entities.Ressource
-        return await RessourceEntity.findOne({where: {category: category}})
+        return await RessourceEntity.find({where: {category: category}})
     }
 
     public async getRessourcesByType(type: any) {
         const RessourceEntity = this.entities.Ressource
-        return await RessourceEntity.findOne({where: {type: type}})
+        return await RessourceEntity.find({where: {type: type}})
     }
 
 

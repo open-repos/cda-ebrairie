@@ -1,4 +1,4 @@
-import { IsString, IsDefined, MinLength, IsInt } from 'class-validator'
+import { IsString, IsDefined, IsInt } from 'class-validator'
 import { AbstractDto } from '../../../../common/abstractDto'
 
 export interface IRequestCreateBorrowingDto {
