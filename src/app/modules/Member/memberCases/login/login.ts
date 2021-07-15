@@ -1,37 +1,37 @@
-import { UserRepo } from "../../userRepo";
-import { loginUserProps } from "../../userType";
+import { MemberRepo } from "../../memberRepo";
+import { loginMemberProps } from "../../memberType";
 import argon2 from "argon2";
 import { sign } from "jsonwebtoken";
 import { JWT_PASSPHRASE } from "../../../../../constant";
 
 //Equivalent to a specific service in a CRUD API
 export class Login {
-  private userRepo: UserRepo;
+  private memberRepo: MemberRepo;
 
-  constructor(userRepo: UserRepo) {
-    this.userRepo = userRepo;
+  constructor(memberRepo: MemberRepo) {
+    this.memberRepo = memberRepo;
   }
 
   //This is what our use case will do
-  public async execute(props: loginUserProps) {
+  public async execute(props: loginMemberProps) {
     try {
       const { email, password } = props;
       console.log("email : ", email);
       console.log("password : ", password);
 
-      const user = await this.userRepo.getUserByEmail(email);
+      const member = await this.memberRepo.getMemberByEmail(email);
 
-      if (!user) {
+      if (!member) {
         return {
           success: false,
           message: "Email or password missmatch",
         };
       }
 
-      console.log("password user in database", user.password);
+      console.log("password member in database", member.password);
       console.log("password in body", password);
 
-      const passwordMatches = await argon2.verify(user.password, password);
+      const passwordMatches = await argon2.verify(member.password, password);
       console.log("passwordMatches", passwordMatches);
 
       if (!passwordMatches) {
@@ -42,13 +42,13 @@ export class Login {
       }
 
       //Création de notre JWT token
-      const jwtToken = sign({ id: user.id }, JWT_PASSPHRASE);
+      const jwtToken = sign({ id: member.id }, JWT_PASSPHRASE);
       console.log("TOKEN", jwtToken);
 
       return {
         success: true,
         payload: {
-          user,
+          member,
           token: jwtToken,
         },
       };

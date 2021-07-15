@@ -1,16 +1,16 @@
-import { CreateUser } from "./createUser";
+import { CreateMember } from "./createMember";
 import { Request, Response } from "express";
 import { validate } from "class-validator";
 
 //DTO
-import { RequestCreateUserDto } from "./createUserDto";
+import { RequestCreateMemberDto } from "./createMember";
 
 //Controller
-export class CreateUserController {
-  private useCase: CreateUser;
+export class CreateMemberController {
+  private memberCase: CreateMember;
 
-  constructor(createUser: CreateUser) {
-    this.useCase = createUser;
+  constructor(createMember: CreateMember) {
+    this.memberCase = createMember;
   }
 
   public async execute(req: Request, res: Response) {
@@ -19,19 +19,19 @@ export class CreateUserController {
     //     password:"*******"
     // }
 
-    const requestUserDto = new RequestCreateUserDto(req.body);
-    const errors = await validate(requestUserDto);
+    const requestMemberDto = new RequestCreateMemberDto(req.body);
+    const errors = await validate(requestMemberDto);
 
-    console.log("Request DTO create user errors : ", errors);
+    console.log("Request DTO create member errors : ", errors);
 
-    const dtoErrors = await requestUserDto.isValid(requestUserDto);
+    const dtoErrors = await requestMemberDto.isValid(requestMemberDto);
 
     if (!!dtoErrors) {
       return res.status(400).json(dtoErrors);
     }
 
     try {
-      const result = await this.useCase.execute(req.body);
+      const result = await this.memberCase.execute(req.body);
 
       if (!result.success) {
         return res.status(400).json(result.message);

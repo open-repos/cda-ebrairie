@@ -1,13 +1,13 @@
-import { entitiesObject } from "../../../../../app/database/typeorm/entities";
+import { entitiesObject } from "../../../../database/typeorm/entities";
 
-import { UserRepo } from "../../userRepo";
+import { MemberRepo } from "../../memberRepo";
 // import { authService } from '../../services';
 
 import { Login } from "./login";
 import { LoginController } from "./loginController";
 
-const userRepo = new UserRepo(entitiesObject);
-const login = new Login(userRepo);
+const memberRepo = new MemberRepo(entitiesObject);
+const login = new Login(memberRepo);
 const loginController = new LoginController(login);
 
 export { login, loginController };

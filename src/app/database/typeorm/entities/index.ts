@@ -8,7 +8,6 @@ import { RessourceLocation } from "./ressourceLocation";
 import { Row } from "./row";
 import { Type } from "./type";
 import { Wishlist } from "./wishlist";
-import { User } from "./user";
 
 const entities = [
   Author,
@@ -21,7 +20,6 @@ const entities = [
   Row,
   Type,
   Wishlist,
-  User,
 ];
 
 const entitiesObject = {
@@ -35,7 +33,6 @@ const entitiesObject = {
   Row,
   Type,
   Wishlist,
-  User,
 };
 
 export { entities, entitiesObject };
