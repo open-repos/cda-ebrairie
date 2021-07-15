@@ -1,21 +1,35 @@
-import { AuthorRepo } from "../../authorRepo";
-import { authorProps } from '../../authorTypes'
+//UseCase -> Service -> de la logique
+
+import { AuthorRepo } from '../../authorRepo';
+import { authorProps } from '../../authorTypes';
 
 export class CreateAuthor {
-    private authorRepo: AuthorRepo
+    private authorRepo : AuthorRepo;
 
-    constructor(authorRepo: AuthorRepo) {
-        this.authorRepo = authorRepo
+    constructor(authorRepo : AuthorRepo){
+        this.authorRepo = authorRepo;
     }
 
-    public async createAuthor(props: authorProps) {
+    public async execute(props: authorProps){
+    
         try {
-            await this.authorRepo.createAuthor(props)
-            return {
-                success: true
+            const authorAlreadyExists = await this.authorRepo.exists(props.firstName, props.lastName);
+
+            if (authorAlreadyExists ) {
+                return {
+                    success: false,
+                    message: 'Author already exists'
+                }
             }
 
-        } catch (err) {
+            await this.authorRepo.create(props);
+
+            return {
+                success: true,
+                message: 'Author is correctly created'
+            }
+        }
+        catch (err) {
             return {
                 success: false,
                 message: err
