@@ -1,15 +1,20 @@
-import { Entity, PrimaryGeneratedColumn, BaseEntity, ManyToOne } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, BaseEntity, ManyToOne, OneToOne, JoinColumn } from "typeorm";
 import { Row } from "./row";
 import { Floor } from "./floor";
+import { Ressource } from "./ressource";
 
 @Entity()
 export class RessourceLocation extends BaseEntity {
-  @PrimaryGeneratedColumn("uuid")
-  id: number; //uuid:pour faire en sorte que l'id soit plus complexe
+  @PrimaryGeneratedColumn()
+  id: number;
 
   @ManyToOne(() => Floor, (floor) => floor.ressourceLocations, { eager: true })
   floor: Floor;
 
   @ManyToOne(() => Row, (row) => row.ressourceLocations, { eager: true })
   row: Row;
+
+  @OneToOne(() => Ressource, {eager: true})
+  @JoinColumn()
+  ressource: Ressource
 }

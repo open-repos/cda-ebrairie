@@ -16,4 +16,4 @@ export const DB_HOST = process.env.DB_HOST || "localhost";
 export const DB_PORT = parseInt(process.env.DB_PORT as string) || 3306;
 
 export const JWT_PASSPHRASE =
-  process.env.JWT_PASSPHRASE || "default shit passphrase";
+  process.env.JWT_PASSPHRASE || "default passphrase";
