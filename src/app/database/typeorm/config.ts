@@ -19,7 +19,7 @@ const databaseCredentials:{[index:string]:any} = {
     synchronize: true,
     entities: [] as any[],
   },
-  production: {
+  "production": {
     type: DB_DIALECT,
     database: DB_DATABASE,
     host: DB_HOST,
