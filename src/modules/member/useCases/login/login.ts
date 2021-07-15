@@ -1,8 +1,8 @@
 import { MemberRepo } from "../../memberRepo";
-import { loginMemberProps } from "../../memberType";
+import { loginMemberProps } from "../../memberTypes";
 import argon2 from "argon2";
 import { sign } from "jsonwebtoken";
-import { JWT_PASSPHRASE } from "../../../../../constant";
+import { JWT_PASSPHRASE } from "../../../../constant";
 
 //Equivalent to a specific service in a CRUD API
 export class Login {

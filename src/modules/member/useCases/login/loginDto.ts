@@ -1,5 +1,5 @@
 import { IsDefined, IsEmail, IsString } from "class-validator";
-import { AbstractDto } from "../../../../../common/abstractDto";
+import { AbstractDto } from "../../../../common/abstractDto";
 
 export interface IRequestLoginDto {
   email: string;

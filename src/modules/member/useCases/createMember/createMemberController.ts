@@ -1,16 +1,15 @@
 import { CreateMember } from "./createMember";
 import { Request, Response } from "express";
-import { validate } from "class-validator";
 
 //DTO
-import { RequestCreateMemberDto } from "./createMember";
+import { RequestCreateMemberDto } from "./createMemberDto";
 
 //Controller
 export class CreateMemberController {
-  private memberCase: CreateMember;
+  private useCase: CreateMember;
 
   constructor(createMember: CreateMember) {
-    this.memberCase = createMember;
+    this.useCase = createMember;
   }
 
   public async execute(req: Request, res: Response) {
@@ -18,11 +17,8 @@ export class CreateMemberController {
     //     email:"qsdqsd@qsdqs.com"
     //     password:"*******"
     // }
-
+    const { firstName, lastName, email, password } = req.body;
     const requestMemberDto = new RequestCreateMemberDto(req.body);
-    const errors = await validate(requestMemberDto);
-
-    console.log("Request DTO create member errors : ", errors);
 
     const dtoErrors = await requestMemberDto.isValid(requestMemberDto);
 
@@ -31,7 +27,13 @@ export class CreateMemberController {
     }
 
     try {
-      const result = await this.memberCase.execute(req.body);
+      const result = await this.useCase.execute({
+        firstName,
+        lastName,
+        email,
+        password,
+        isAdmin: false,
+      });
 
       if (!result.success) {
         return res.status(400).json(result.message);

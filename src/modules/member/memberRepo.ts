@@ -1,5 +1,4 @@
-import { createMemberProps } from "./memberType";
-import { Member } from "../../database/typeorm/entities/member";
+import { createMemberProps } from "./memberTypes";
 
 export class MemberRepo {
   private entities: any;
@@ -28,7 +27,7 @@ export class MemberRepo {
     return !!result === true;
   }
 
-  public async getMemberByEmail(email: string): Promise<Member> {
+  public async getMemberByEmail(email: string) {
     const MemberEntity = this.entities.Member;
 
     const result = await MemberEntity.findOne({ email: email });

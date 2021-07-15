@@ -1,5 +1,5 @@
 import { MemberRepo } from "../../memberRepo";
-import { createMemberProps } from "../../memberType";
+import { createMemberProps } from "../../memberTypes";
 import argon2 from "argon2";
 
 export class CreateMember {
@@ -17,6 +17,7 @@ export class CreateMember {
         return {
           success: false,
           message: "User already exists",
+          field: "email", //si erreur : cohérence avec les autres messages d'erreurs données par le dto
         };
       }
 

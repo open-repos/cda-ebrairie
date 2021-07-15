@@ -1,4 +1,4 @@
-import { entitiesObject } from "../../../../database/typeorm/entities";
+import { entitiesObject } from "../../../../app/database/typeorm/entities";
 import { MemberRepo } from "../../memberRepo";
 import { CreateMember } from "./createMember";
 import { CreateMemberController } from "./createMemberController";
