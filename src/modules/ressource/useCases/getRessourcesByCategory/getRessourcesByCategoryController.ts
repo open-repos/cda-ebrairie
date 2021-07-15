@@ -10,8 +10,6 @@ export class GetRessourcesByCategoryController {
 
     public async execute(req: Request, res: Response) {
         const category = req.params.category
-        console.log(category);
-        
 
         if (!category) {
             return res.status(400).json({

@@ -27,6 +27,12 @@ export class RessourceRepo {
         return await RessourceEntity.findOne({where: {category: category}})
     }
 
+    public async getRessourcesByType(type: any) {
+        const RessourceEntity = this.entities.Ressource
+        return await RessourceEntity.findOne({where: {type: type}})
+    }
+
+
     // public async deleteRessource(id: any) {
     //     const RessourceEntity = this.entities.Ressource
     //     return await RessourceEntity.delete({id: id})
