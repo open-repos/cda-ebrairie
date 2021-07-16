@@ -29,3 +29,5 @@ Run the commands :
     `create DATABASE e_brairie;`
 
 ## Dependencies
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png"  width="100" height="50">
+<img src="https://blog.back4app.com/wp-content/uploads/2021/01/expressjs.png"  width="100" height="50">
