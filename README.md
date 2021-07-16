@@ -60,7 +60,7 @@ Class-Validator : allows use of decorator and non-decorator based validation. In
 
 Argon 2 : a function to hash password
 
-Json Web Token : is a proposed Internet standard. We used a jwt to authenticate the user.
+Json Web Token : is a proposed Internet standard. We used a jwt to authenticate the user. 
 
 Morgan : HTTP request logger middleware for node.js
 
