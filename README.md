@@ -23,6 +23,7 @@ Run the commands :
     DB_PASSWORD
     DB_HOST 
     DB_PORT
+    JWT_PASSPHRASE
     
 2/ Start your mysql service and run the command : 
     `create DATABASE e_brairie;`
