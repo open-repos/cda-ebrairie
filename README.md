@@ -68,6 +68,7 @@ Dotenv
 
 ## Diagrams
 Use Case diagram
+![sequence diagram](cas_utilisation_e-brairie.png)
 
 Sequence diagram: Borrowing a ressource
 ![sequence diagram](sequence-ebrairie.png)
