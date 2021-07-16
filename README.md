@@ -44,27 +44,27 @@ Run the commands :
 <img src="https://i1.wp.com/blog.fossasia.org/wp-content/uploads/2017/07/pic_logo.png?fit=500%2C500&ssl=1"  width="50" height="50">
 
 
-NodeJs : an open-source, cross-platform, back-end JavaScript runtime environment
+**NodeJs :** an open-source, cross-platform, back-end JavaScript runtime environment
 
-Express : a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications
+**Express :** a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications
 
-TypeScript : an open-source language which builds on JavaScript, one of the world’s most used tools, by adding static type definitions
+**TypeScript :** an open-source language which builds on JavaScript, one of the world’s most used tools, by adding static type definitions
 
-TypeOrm : an ORM that can run in NodeJS. Its goal is to always support the latest JavaScript features and provide additional features that help you to develop any kind of application that uses databases - from small applications with a few tables to large scale enterprise applications with multiple databases.
+**TypeOrm :** an ORM that can run in NodeJS. Its goal is to always support the latest JavaScript features and provide additional features that help you to develop any kind of application that uses databases - from small applications with a few tables to large scale enterprise applications with multiple databases.
 
-Mysql : an open-source relational database management system (RDBMS)
+**Mysql :** an open-source relational database management system (RDBMS)
 
-Nodemon : a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected
+**Nodemon :** a tool that helps develop node.js based applications by automatically restarting the node application when file changes in the directory are detected
 
-Class-Validator : allows use of decorator and non-decorator based validation. Internally uses validator.js to perform validation. Class-validator works on both browser and node.js platforms.
+**Class-Validator :** allows use of decorator and non-decorator based validation. Internally uses validator.js to perform validation. Class-validator works on both browser and node.js platforms.
 
-Argon 2 : a function to hash password
+**Argon 2 :** a function to hash password
 
-Json Web Token : is a proposed Internet standard. We used a jwt to authenticate the user. 
+**Json Web Token :** is a proposed Internet standard. We used a jwt to authenticate the user. 
 
-Morgan : HTTP request logger middleware for node.js
+**Morgan :** HTTP request logger middleware for node.js
 
-Dotenv : a module that loads environment variables from a .env file into process.env, we used it to store confidential variables
+**Dotenv :** a module that loads environment variables from a .env file into process.env, we used it to store confidential variables
 
 
 ## Diagrams
