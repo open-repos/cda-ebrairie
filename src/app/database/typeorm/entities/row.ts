@@ -7,7 +7,7 @@ import {
 } from "typeorm";
 import { RessourceLocation } from "./ressourceLocation";
 
-@Entity()
+@Entity({name: "shelf"})
 export class Row extends BaseEntity {
   @PrimaryGeneratedColumn()
   id: number; //uuid:pour faire en sorte que l'id soit plus complexe

@@ -38,8 +38,8 @@ export class CreateAuthorController {
             })
         }
 
-        const authors = await this.useCase.execute({firstName, lastName, bio});
-        console.log('Controller authors result', authors);
-        return res.status(200).json(authors);
+        const author = await this.useCase.execute({firstName, lastName, bio});
+        console.log('Controller authors result', author);
+        return res.status(200).json(author);
     }
 }

@@ -12,7 +12,7 @@ const databaseCredentials:{[index:string]:any} = {
     type: DB_DIALECT,
     database: DB_DATABASE,
     host: DB_HOST,
-    socketPath: "/Applications/MAMP/tmp/mysql/mysql.sock",
+    // socketPath: "/Applications/MAMP/tmp/mysql/mysql.sock", // Cette ligne n'est que si on utilise MAMP ! 
     username: DB_USERNAME,
     password: DB_PASSWORD,
     logging: true,
