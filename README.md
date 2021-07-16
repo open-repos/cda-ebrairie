@@ -30,18 +30,48 @@ Run the commands :
 
 ## Dependencies
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1280px-Node.js_logo.svg.png"  width="100" height="50">
+
 <img src="https://blog.back4app.com/wp-content/uploads/2021/01/expressjs.png"  width="100" height="50">
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/1200px-Typescript_logo_2020.svg.png"  width="50" height="50">
+
 <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/1200px-MySQL.svg.png"  width="100" height="50">
+
 <img src="https://miro.medium.com/max/739/1*H-mbMzd_8HgblPZb_KlPvw.png"  width="100" height="50">
+
 <img src="https://user-images.githubusercontent.com/13700/35731649-652807e8-080e-11e8-88fd-1b2f6d553b2d.png"  width="50" height="50">
+
 <img src="https://i1.wp.com/blog.fossasia.org/wp-content/uploads/2017/07/pic_logo.png?fit=500%2C500&ssl=1"  width="50" height="50">
 
+NodeJs
+
+Express
+
+TypeScript
+
+TypeOrm
+
+Mysql
+
+Nodemon
+
+Class-Validator
+
+Argon 2
+
+Json Web Token
+
+Morgan
+
+Dotenv
 
 
+## Diagrams
+Use Case diagram
 
+Sequence diagram: Borrowing a ressource
+![sequence diagram](sequence-ebrairie.png)
 
-
-
-## Diagrammes 
+Class diagram
+![class diagram](diagramme_classes_e-brairie.png)
 
